@@ -2,3 +2,18 @@
 2026-06-08 12:05:33,216 | INFO | bot.validators | Validation error: quantity must be numeric
 2026-06-08 12:05:33,216 | INFO | bot.validators | Validation error: price is required for LIMIT orders
 2026-06-08 12:05:33,216 | INFO | bot.validators | Validation error: side must be BUY or SELL
+2026-06-08 12:07:44,633 | INFO | bot.validators | Validation error: price is required for LIMIT orders
+2026-06-08 12:07:44,634 | INFO | bot.validators | Validation error: side must be BUY or SELL
+2026-06-08 12:07:44,636 | INFO | bot.validators | Validation error: quantity must be numeric
+2026-06-08 12:08:31,090 | INFO | bot.orders | Placing order: symbol=BTCUSDT side=BUY type=MARKET quantity=0.001
+2026-06-08 12:08:31,094 | DEBUG | filelock | Attempting to acquire lock 4363089680 on logs/order.lock
+2026-06-08 12:08:31,101 | DEBUG | filelock | Lock 4363089680 acquired on logs/order.lock
+2026-06-08 12:08:31,104 | DEBUG | bot.client | Binance request: method=POST endpoint=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780900711104, 'signature': '69f058292f56a92fd41b360cbc3d4f634a480379dfbe1b7801e0c77a93935867'}
+2026-06-08 12:08:31,135 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-06-08 12:08:31,666 | ERROR | bot.client | Binance API request failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1780900711104&signature=69f058292f56a92fd41b360cbc3d4f634a480379dfbe1b7801e0c77a93935867 (Caused by NameResolutionError("HTTPSConnection(host='testnet.binancefuture.com', port=443): Failed to resolve 'testnet.binancefuture.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-06-08 12:08:31,675 | DEBUG | bot.acid | Order placement attempt finished
+2026-06-08 12:08:31,688 | DEBUG | filelock | Attempting to release lock 4363089680 on logs/order.lock
+2026-06-08 12:08:31,706 | DEBUG | filelock | Lock 4363089680 released on logs/order.lock
+2026-06-08 12:10:16,629 | INFO | bot.validators | Validation error: side must be BUY or SELL
+2026-06-08 12:10:16,827 | INFO | bot.validators | Validation error: quantity must be numeric
+2026-06-08 12:10:17,050 | INFO | bot.validators | Validation error: price is required for LIMIT orders

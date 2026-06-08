@@ -60,6 +60,12 @@ Order placement uses an ACID-inspired wrapper. It validates input before calling
 
 The CLI rejects missing `LIMIT` prices, invalid sides, unsupported order types, non-numeric quantities, and non-positive quantities or prices with graceful error messages.
 
+## Tests
+
+```bash
+.venv/bin/python -m unittest discover -s tests
+```
+
 ## Assumptions
 
 - The bot targets Binance Futures testnet only: `https://testnet.binancefuture.com`.
