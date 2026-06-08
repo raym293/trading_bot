@@ -1,0 +1,4 @@
+
+2026-06-08 12:05:33,216 | INFO | bot.validators | Validation error: quantity must be numeric
+2026-06-08 12:05:33,216 | INFO | bot.validators | Validation error: price is required for LIMIT orders
+2026-06-08 12:05:33,216 | INFO | bot.validators | Validation error: side must be BUY or SELL
